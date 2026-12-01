@@ -1,6 +1,6 @@
 {
  "channel": "formulaAccaud",
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "sections": [
   {
    "key": "E",
@@ -2264,7 +2264,9 @@
     270,
     276,
     278,
-    279
+    279,
+    280,
+    281
    ],
    "files": [
     {
@@ -2314,6 +2316,14 @@
     {
      "name": "kirill-lotin-ogsc.html",
      "id": 279
+    },
+    {
+     "name": "КлиентБанк_Excel_БП20_v3.epf",
+     "id": 280
+    },
+    {
+     "name": "КлиентБанк_Excel_БП20_v4.epf",
+     "id": 281
     }
    ],
    "photo": true,
