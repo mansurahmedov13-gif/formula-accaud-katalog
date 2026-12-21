@@ -1,6 +1,6 @@
 {
  "channel": "formulaAccaud",
- "updated": "2026-12-05",
+ "updated": "2026-12-22",
  "sections": [
   {
    "key": "E",
@@ -2269,7 +2269,8 @@
     281,
     282,
     283,
-    284
+    284,
+    293
    ],
    "files": [
     {
@@ -2339,6 +2340,10 @@
     {
      "name": "PereprovedenieStatyaDDS.epf",
      "id": 284
+    },
+    {
+     "name": "КлиентБанк_Excel_БП20_v5.epf",
+     "id": 293
     }
    ],
    "photo": true,
